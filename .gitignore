@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+.hallmark/
+playwright-report/
+test-results/
